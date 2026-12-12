@@ -1,11 +1,11 @@
 # Biomecraft Demo
 
-Windows demo of **Biomecraft**, a PCG biome and ecosystem tool for Unreal Engine 5.6 to 5.8: you drop your own meshes
+Windows demo of **Biomecraft**, a PCG biome and ecosystem tool for Unreal Engine 5.6 to 5.9: you drop your own meshes
 into a biome's layers and it places them by slope, height, moisture, sunlight and water. The demo is the plugin's own
 showcase, packaged as a Shipping build with UE 5.8.
 
 **Download:** [BiomecraftDemo_Win64.zip](https://github.com/filipetessaro/biomecraft-demo/releases/latest/download/BiomecraftDemo_Win64.zip)
-(930 MB). Windows 64-bit, DirectX 12. No engine needed.
+(934 MB). Windows 64-bit, DirectX 12. No engine needed.
 
 **Free starter kit:** [BiomecraftStarterKit.zip](https://github.com/filipetessaro/biomecraft-demo/releases/latest/download/BiomecraftStarterKit.zip)
 (743 MB). The same valley as Unreal content, with the six biomes filled with 50 CC0 models from Poly Haven. Copy the
